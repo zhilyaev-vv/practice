@@ -1,0 +1,8 @@
+venv/
+*.pyc
+__pycache__/
+.dbt/
+target/
+logs/
+banking_dbt/logs/
+banking_dbt/target/
